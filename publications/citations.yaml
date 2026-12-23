@@ -1,3 +1,13 @@
+- id: specdec
+  title: "Speculative Decoding and the Curse of Multilinguality"
+  authors:
+    - Nirajan Paudel*
+    - Michael Ginn*
+    - Luc de Nardi
+    - Alexis Palmer
+  publisher: "To appear at EACL 2027 (main conference)"
+  date: "2027-03-01"
+  link: https://arxiv.org/abs/2605.30580
 - id: fsts
   title: "Neural Induction of Finite-State Transducers"
   authors:
